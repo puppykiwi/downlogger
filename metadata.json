@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Downlogger"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Quickly log negative mood moments with optional checkboxes and multi-line notes",
+        "EnabledByDefault": true,
+        "Icon": "face-sad-symbolic",
+        "Id": "org.kde.downlogger",
+        "License": "GPL-3.0-or-later",
+        "Name": "Downlogger",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
