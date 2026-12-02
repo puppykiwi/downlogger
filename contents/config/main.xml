@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="checkbox1Label" type="String">
+      <label>Label for the first optional checkbox.</label>
+      <default>Mental</default>
+    </entry>
+    <entry name="checkbox2Label" type="String">
+      <label>Label for the second optional checkbox.</label>
+      <default>Inebriated</default>
+    </entry>
+    <entry name="logFilePath" type="String">
+      <label>Path to the JSONL file where entries are saved.</label>
+      <default>~/.local/share/downlogger/entries.jsonl</default>
+    </entry>
+    <entry name="closeOnSave" type="Bool">
+      <label>Automatically close the popup after saving an entry.</label>
+      <default>false</default>
+    </entry>
+    <entry name="recentCount" type="Int">
+      <label>Number of recent entries to display in the widget.</label>
+      <default>5</default>
+    </entry>
+  </group>
+</kcfg>
